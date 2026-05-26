@@ -1,0 +1,10 @@
+# Waste Classifier AI - Dependencies
+# All standard library except below (Python 3.8+)
+
+# No external packages required!
+# Uses only Python built-ins:
+#   - urllib  (HTTP requests)
+#   - base64  (image encoding)
+#   - json    (API response parsing)
+#   - pathlib (file handling)
+#   - sys, os (system utilities)

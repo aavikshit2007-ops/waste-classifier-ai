@@ -1,0 +1,8 @@
+{
+  "category": "Recyclable",
+  "item_detected": "Plastic water bottle (PET)",
+  "confidence": "High",
+  "disposal_tip": "Rinse the bottle, remove the cap, crush it flat, and place it in your blue recycling bin.",
+  "recyclable": true,
+  "environmental_impact": "Plastic bottles take up to 450 years to decompose; recycling one bottle saves enough energy to power a light bulb for 6 hours."
+}
